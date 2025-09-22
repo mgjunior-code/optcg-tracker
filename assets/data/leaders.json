@@ -1,0 +1,38 @@
+[
+  {
+    "id": "OP01-001_Zoro",
+    "name": "Roronoa Zoro",
+    "colors": ["Red"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP01-001.jpg"
+  },
+  {
+    "id": "OP01-002_Law",
+    "name": "Trafalgar Law",
+    "colors": ["Red","Green"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP01-002.jpg"
+  },
+  {
+    "id": "OP01-003_Luffy",
+    "name": "Monkey D. Luffy",
+    "colors": ["Red","Green"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP01-003.jpg"
+  },
+  {
+    "id": "OP01-060_Doffy",
+    "name": "Donquixote Doflamingo",
+    "colors": ["Blue"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP01-060.jpg"
+  },
+  {
+    "id": "OP01-062_Kaido",
+    "name": "Kaido",
+    "colors": ["Blue","Purple"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP01-062.jpg"
+  },
+  {
+    "id": "OP12-001_Rayleigh",
+    "name": "Silvers Rayleigh",
+    "colors": ["Red"],
+    "image": "https://onepiece.limitlesstcg.com/cards/OP12-001.jpg"
+  }
+]

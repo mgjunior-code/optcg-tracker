@@ -1,0 +1,76 @@
+# -----------------------------
+# OS / Editor junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# -----------------------------
+# IDE / Project files
+# -----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.atom/
+.history
+.svn/
+.fleet/
+
+# -----------------------------
+# Flutter / Dart / Pub
+# -----------------------------
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/doc/api/
+coverage/
+
+# Deixe pubspec.lock COMMITADO (apps): útil para builds reprodutíveis
+
+# -----------------------------
+# Build outputs (todas as plataformas)
+# -----------------------------
+build/
+**/ios/Flutter/.last_build_id
+ios/Pods/
+macos/Pods/
+.android/
+.macos/
+
+# Android Studio build variants
+android/app/debug
+android/app/profile
+android/app/release
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
+
+# -----------------------------
+# Isar (runtime/db files)
+# -----------------------------
+# Mantemos os arquivos gerados *.g.dart no repositório (necessários para CI).
+# Ignore somente artefatos de banco que por engano caiam no repo:
+*.isar
+isar.lock
+
+# -----------------------------
+# Swift Package Manager / misc
+# -----------------------------
+.swiftpm/
+migrate_working_dir/
+
+# -----------------------------
+# Outros (caso use fastlane, etc.)
+# -----------------------------
+# fastlane/report.xml
+# fastlane/Preview.html
+# fastlane/screenshots
